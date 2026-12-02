@@ -14,7 +14,7 @@
   <img alt="No cloud" src="https://img.shields.io/badge/Cloud-none-555555?style=flat-square">
 </p>
 
-**Video:** _link coming soon_
+**Video:** https://youtu.be/ZDuFqNho85M
 
 Saras is my home robot, and this is its third version. Saras 2 sent every thought to a cloud model and waited for the
 answer. Saras 3 does everything on the robot itself, on an NVIDIA Jetson AGX Orin: it hears, sees, thinks, talks,
