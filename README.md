@@ -26,16 +26,6 @@ idea is that you can follow the same steps with your own robot.
 
 ---
 
-## The Saras series
-
-| Version | Brain | Video | Repository |
-|---|---|---|---|
-| **Saras 1** | Raspberry Pi + ChatGPT | [I Built a ChatGPT AI Robot That Moves, Talks, and Thinks on Its Own](https://www.youtube.com/watch?v=e-nbSGRFP4Q) · [Hardware build](https://www.youtube.com/watch?v=IT1uBUsOmUY) | [saras-ai-robot](https://github.com/techwithanant/saras-ai-robot) |
-| **Saras 2** | Raspberry Pi + Claude (cloud) | [What Happens When You Give Claude a Body?](https://www.youtube.com/watch?v=zrvFgxxDrIU) | [saras_ai_robot_v2](https://github.com/techwithanant/saras_ai_robot_v2) |
-| **Saras 3** | Jetson AGX Orin, fully local | _coming soon_ | this repository |
-
----
-
 ## What Saras 3 can do
 
 - **Answers out loud with no cloud.** Ask "who are you?" and it replies in about **2.8 s**, versus about 9 s for Saras 2.
